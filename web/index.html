@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0a1220">
+  <meta name="description" content="RESQNET AI: offline-first disaster intelligence and emergency coordination prototype.">
+  <title>RESQNET AI</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon.svg">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <a class="skip" href="#view">Skip to content</a>
+  <header class="topbar">
+    <a class="brand" href="#/dashboard" aria-label="RESQNET AI home">
+      <img src="icon.svg" alt="" width="34" height="34">
+      <div><div class="brand-name">RESQNET <span>AI</span></div><div class="brand-tag">Offline disaster intelligence</div></div>
+    </a>
+    <div class="top-chips">
+      <button id="voice-toggle" class="chip chip-neutral voice-btn" aria-pressed="false" title="Say \"Emergency RESQNET\" to trigger SOS (app must stay open)">🎙 Voice SOS: off</button>
+      <span id="net-chip" class="chip"></span>
+      <span id="sw-chip" class="chip chip-warn"><span>Preparing offline cache…</span></span>
+      <span class="chip chip-neutral device-chip" title="This device's alias"><span id="device-alias">…</span></span>
+    </div>
+    <button id="quick-sos" class="btn sos-btn" aria-label="Create SOS report">SOS</button>
+  </header>
+  <div class="layout">
+    <nav id="sidenav" class="sidenav" aria-label="Main navigation"></nav>
+    <main id="view" class="view" tabindex="-1"><div class="loading">Starting RESQNET AI…</div></main>
+  </div>
+  <nav id="bottomnav" class="bottomnav" aria-label="Main navigation"></nav>
+  <footer class="footer-note">Research prototype, not a certified emergency system. Contact official emergency services whenever possible. Do not enter dangerous areas.</footer>
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+  <div id="modal-root"></div>
+  <noscript><p style="padding:2rem;color:#fff">RESQNET AI needs JavaScript enabled.</p></noscript>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

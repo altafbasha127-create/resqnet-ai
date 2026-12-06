@@ -1,0 +1,36 @@
+{
+  "name": "RESQNET AI",
+  "short_name": "RESQNET",
+  "description": "Offline-first disaster intelligence and emergency coordination prototype.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0a1220",
+  "theme_color": "#0a1220",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Emergency SOS",
+      "short_name": "SOS",
+      "url": "./index.html#/sos?auto=1",
+      "icons": [
+        {
+          "src": "icon.svg",
+          "sizes": "any"
+        }
+      ]
+    },
+    {
+      "name": "Safety Kit",
+      "short_name": "Safety",
+      "url": "./index.html#/safetykit"
+    }
+  ]
+}
