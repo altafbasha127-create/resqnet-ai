@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RESQNET AI · Test suite</title>
+  <link rel="stylesheet" href="css/app.css">
+  <style>
+    body { padding: 1.5rem; }
+    .t-row { display: flex; gap: .7rem; padding: .45rem .7rem; border-bottom: 1px solid var(--line); font-size: .9rem; }
+    .t-pass { color: #86efac; } .t-fail { color: #fca5a5; }
+    pre { white-space: pre-wrap; color: #fca5a5; margin: .2rem 0 0; font-size: .8rem; }
+  </style>
+</head>
+<body>
+  <h1>RESQNET AI · automated tests</h1>
+  <p class="muted">Runs in this browser against throwaway databases (your real data is not touched).</p>
+  <div id="summary" class="card">Running…</div>
+  <div id="results" class="card"></div>
+  <script type="module" src="js/tests.js"></script>
+</body>
+</html>
